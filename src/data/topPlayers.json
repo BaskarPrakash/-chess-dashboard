@@ -1,0 +1,250 @@
+[
+    {
+        "rank": 1,
+        "name": "Magnus Carlsen",
+        "username": "MagnusCarlsen",
+        "title": "GM",
+        "category": "Blitz",
+        "avatar": "https://images.chesscomfiles.com/uploads/v1/user/3889224.121e2094.200x200o.361c2f8a59c2.jpg"
+    },
+    {
+        "rank": 2,
+        "name": "Hikaru Nakamura",
+        "username": "Hikaru",
+        "title": "GM",
+        "category": "Blitz",
+        "avatar": "https://images.chesscomfiles.com/uploads/v1/user/15448422.88c010c1.200x200o.3c5619f5441e.png"
+    },
+    {
+        "rank": 3,
+        "name": "Ediz G\u00fcrel",
+        "username": "gurelediz",
+        "title": "GM",
+        "category": "Blitz",
+        "avatar": "https://images.chesscomfiles.com/uploads/v1/user/50386860.8f4bcdc7.200x200o.52a55edd9e84.jpg"
+    },
+    {
+        "rank": 4,
+        "name": "Nihal Sarin",
+        "username": "nihalsarin",
+        "title": "GM",
+        "category": "Blitz",
+        "avatar": "https://images.chesscomfiles.com/uploads/v1/user/7195919.159050ca.200x200o.883e75faf64e.jpg"
+    },
+    {
+        "rank": 5,
+        "name": "Alireza Firouzja",
+        "username": "Firouzja2003",
+        "title": "GM",
+        "category": "Blitz",
+        "avatar": "https://images.chesscomfiles.com/uploads/v1/user/42022994.2c7a0722.200x200o.3088f5180d8d.jpg"
+    },
+    {
+        "rank": 6,
+        "name": "Denis Lazavik",
+        "username": "DenLaz",
+        "title": "GM",
+        "category": "Blitz",
+        "avatar": "https://images.chesscomfiles.com/uploads/v1/user/34145346.088fe903.200x200o.497edc350e6a.webp"
+    },
+    {
+        "rank": 7,
+        "name": "Praggnanandhaa Rameshbabu",
+        "username": "rpragchess",
+        "title": "GM",
+        "category": "Blitz",
+        "avatar": "https://images.chesscomfiles.com/uploads/v1/user/28692936.02da0bac.200x200o.d0b1b8f66ac2.jpg"
+    },
+    {
+        "rank": 8,
+        "name": "Sina Movahed",
+        "username": "Sina-Movahed",
+        "title": "GM",
+        "category": "Blitz",
+        "avatar": "https://images.chesscomfiles.com/uploads/v1/user/429108043.5d448809.200x200o.329b40742875.jpg"
+    },
+    {
+        "rank": 9,
+        "name": "Andy Woodward",
+        "username": "Philippians46",
+        "title": "GM",
+        "category": "Blitz",
+        "avatar": "https://images.chesscomfiles.com/uploads/v1/user/207852275.b5fd5b9c.200x200o.2658380fdb00.png"
+    },
+    {
+        "rank": 10,
+        "name": "Wesley So",
+        "username": "GMWSO",
+        "title": "GM",
+        "category": "Blitz",
+        "avatar": "https://images.chesscomfiles.com/uploads/v1/user/30366824.22d6b1f8.200x200o.bf8ce3f933fc.jpg"
+    },
+    {
+        "rank": 11,
+        "name": "Jose Martinez",
+        "username": "Jospem",
+        "title": "GM",
+        "category": "Blitz",
+        "avatar": "https://images.chesscomfiles.com/uploads/v1/user/26867272.0496c4fd.200x200o.89ccc5145ecc.jpg"
+    },
+    {
+        "rank": 12,
+        "name": "Pranav V",
+        "username": "vi_pranav",
+        "title": "GM",
+        "category": "Blitz",
+        "avatar": "https://images.chesscomfiles.com/uploads/v1/user/93593240.10fc5f09.200x200o.d1f519160672.jpg"
+    },
+    {
+        "rank": 13,
+        "name": "Hans Niemann",
+        "username": "HansOnTwitch",
+        "title": "GM",
+        "category": "Blitz",
+        "avatar": "https://www.chess.com/bundles/web/images/noavatar_l.84a92436.gif"
+    },
+    {
+        "rank": 14,
+        "name": "Faustino Oro",
+        "username": "FaustinoOro",
+        "title": "IM",
+        "category": "Blitz",
+        "avatar": "https://images.chesscomfiles.com/uploads/v1/user/80994690.b4cf9a71.200x200o.14ae099ead7c.jpg"
+    },
+    {
+        "rank": 15,
+        "name": "Arjun Erigaisi",
+        "username": "GHANDEEVAM2003",
+        "title": "GM",
+        "category": "Blitz",
+        "avatar": "https://images.chesscomfiles.com/uploads/v1/user/20718020.b93b0dad.200x200o.ce63c2b5ea24.jpeg"
+    },
+    {
+        "rank": 16,
+        "name": "Ian Nepomniachtchi",
+        "username": "lachesisQ",
+        "title": "GM",
+        "category": "Blitz",
+        "avatar": "https://images.chesscomfiles.com/uploads/v1/user/28417564.288cde61.200x200o.d3c0bb1c1afd.jpg"
+    },
+    {
+        "rank": 17,
+        "name": "Ray Robson",
+        "username": "spicycaterpillar",
+        "title": "GM",
+        "category": "Blitz",
+        "avatar": "https://images.chesscomfiles.com/uploads/v1/user/52129472.c1bdd2d7.200x200o.30201b8ea497.jpeg"
+    },
+    {
+        "rank": 18,
+        "name": "Vladislav Artemiev",
+        "username": "Sibelephant",
+        "title": "GM",
+        "category": "Blitz",
+        "avatar": "https://images.chesscomfiles.com/uploads/v1/user/33903360.eba9f5a2.200x200o.578bfd0b2e17.jpeg"
+    },
+    {
+        "rank": 19,
+        "name": "Nikolas Theodorou",
+        "username": "NikoTheodorou",
+        "title": "GM",
+        "category": "Blitz",
+        "avatar": "https://images.chesscomfiles.com/uploads/v1/user/108520120.b86cc966.200x200o.d85a0c84f2ae.jpg"
+    },
+    {
+        "rank": 20,
+        "name": "Jan-Krzysztof Duda",
+        "username": "Polish_fighter3000",
+        "title": "GM",
+        "category": "Blitz",
+        "avatar": "https://images.chesscomfiles.com/uploads/v1/user/47485766.de241c41.200x200o.7b706ebf58e7.jpeg"
+    },
+    {
+        "rank": 1,
+        "name": "Manu David",
+        "username": "ManuDavid2910",
+        "title": "FM",
+        "category": "Rapid",
+        "avatar": "https://images.chesscomfiles.com/uploads/v1/user/6083387.7db47bc1.200x200o.0634c485076c.jpg"
+    },
+    {
+        "rank": 2,
+        "name": "Andrey Gutov",
+        "username": "GutovAndrey",
+        "title": "GM",
+        "category": "Rapid",
+        "avatar": "https://images.chesscomfiles.com/uploads/v1/user/26824392.45f76f42.200x200o.2bca585e3e36.jpeg"
+    },
+    {
+        "rank": 3,
+        "name": "Sean Winshand",
+        "username": "SeanWinshand",
+        "title": "GM",
+        "category": "Rapid",
+        "avatar": "https://images.chesscomfiles.com/uploads/v1/user/57549096.b48504be.200x200o.4f2d0efb44bb.jpg"
+    },
+    {
+        "rank": 4,
+        "name": "Luis Paulo Supi",
+        "username": "LPSupi",
+        "title": "GM",
+        "category": "Rapid",
+        "avatar": "https://images.chesscomfiles.com/uploads/v1/user/11650164.da85056d.200x200o.67d7a22a745d.jpeg"
+    },
+    {
+        "rank": 5,
+        "name": "Evandro Amorim Barbosa",
+        "username": "Evandro_Barbosa",
+        "title": "GM",
+        "category": "Rapid",
+        "avatar": "https://images.chesscomfiles.com/uploads/v1/user/48066110.f26beab9.200x200o.7c294c6679b3.jpeg"
+    },
+    {
+        "rank": 6,
+        "name": "Giga Quparadze",
+        "username": "GigaQuparadze",
+        "title": "GM",
+        "category": "Rapid",
+        "avatar": "https://images.chesscomfiles.com/uploads/v1/user/44629086.18a299eb.200x200o.41e140ad6097.jpeg"
+    },
+    {
+        "rank": 1,
+        "name": "Andy Woodward",
+        "username": "Philippians46",
+        "title": "GM",
+        "category": "Bullet",
+        "avatar": "https://images.chesscomfiles.com/uploads/v1/user/207852275.b5fd5b9c.200x200o.2658380fdb00.png"
+    },
+    {
+        "rank": 2,
+        "name": "Arkadii Khromaev",
+        "username": "ArkadiiKhromaev",
+        "title": null,
+        "category": "Bullet",
+        "avatar": "https://images.chesscomfiles.com/uploads/v1/user/465636602.a1090b7d.200x200o.ebd78ec3ca88.jpg"
+    },
+    {
+        "rank": 3,
+        "name": "James Chirilov",
+        "username": "ShadowKing71",
+        "title": "FM",
+        "category": "Bullet",
+        "avatar": "https://images.chesscomfiles.com/uploads/v1/user/156574447.fbfd9ddb.200x200o.99c73656c253.png"
+    },
+    {
+        "rank": 1,
+        "name": "Jolin Tsai",
+        "username": "JolinTsai",
+        "title": "GM",
+        "category": "Daily",
+        "avatar": "https://images.chesscomfiles.com/uploads/v1/user/32506052.bf2575ea.200x200o.b78a496bbc70.jpeg"
+    },
+    {
+        "rank": 2,
+        "name": "Andy Mack",
+        "username": "francisbegbie",
+        "title": "FM",
+        "category": "Daily",
+        "avatar": "https://images.chesscomfiles.com/uploads/v1/user/7848044.9d41a5e9.200x200o.2018b3519732.jpeg"
+    }
+]
